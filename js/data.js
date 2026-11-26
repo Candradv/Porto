@@ -57,6 +57,16 @@ const portfolioData = {
   // Proyek aktual disalin langsung dari GitHub (@Candradv) yang sudah dipublish & dideploy
   projects: [
     {
+      id: "bot-discord",
+      nama: "Bot Discord Guild Appeal",
+      status: "Terbaru",
+      deskripsi: "Bot Discord untuk mengelola pengajuan guild appeal, voting staf, status pengajuan, serta warning member dengan penyimpanan SQLite.",
+      teknologi: ["Node.js", "Discord.js", "SQLite"],
+      repoUrl: "https://github.com/Candradv/Bot-Discord",
+      image: "img/projects/bot-discord.svg",
+      imageAlt: "Ilustrasi bot Discord untuk pengelolaan guild appeal"
+    },
+    {
       id: "proyek-karhutla",
       nama: "Sistem Informasi & Edukasi Karhutla",
       status: "Selesai",
