@@ -57,9 +57,20 @@ const portfolioData = {
   // Proyek aktual disalin langsung dari GitHub (@Candradv) yang sudah dipublish & dideploy
   projects: [
     {
+      id: "simusa-web",
+      nama: "Website Promosi SIMUSA",
+      status: "Terbaru",
+      deskripsi: "Website pengenalan dan promosi sistem informasi sekolah terpadu SIMUSA, dengan lima layanan utama dan rincian 19 fitur portal siswa.",
+      teknologi: ["HTML5", "CSS3", "JavaScript", "Vercel"],
+      demoUrl: "https://promosi-simusa-c3se.vercel.app/",
+      repoUrl: "https://github.com/Candradv/Tugas-Promosi-web-sekolah",
+      image: "img/projects/simusa-web.svg",
+      imageAlt: "Pratinjau website promosi SIMUSA"
+    },
+    {
       id: "bot-discord",
       nama: "Bot Discord Guild Appeal",
-      status: "Terbaru",
+      status: "Selesai",
       deskripsi: "Bot Discord untuk mengelola pengajuan guild appeal, voting staf, status pengajuan, serta warning member dengan penyimpanan SQLite.",
       teknologi: ["Node.js", "Discord.js", "SQLite"],
       repoUrl: "https://github.com/Candradv/Bot-Discord",

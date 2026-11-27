@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="800" height="450" fill="#f3f6fb"/>
+  <rect x="36" y="28" width="728" height="394" rx="14" fill="#fff" stroke="#dbe3ef" stroke-width="2"/>
+  <path d="M50 28h700a14 14 0 0 1 14 14v34H36V42a14 14 0 0 1 14-14Z" fill="#123d72"/>
+  <circle cx="59" cy="52" r="5" fill="#f6c453"/>
+  <circle cx="77" cy="52" r="5" fill="#fff" opacity=".8"/>
+  <circle cx="95" cy="52" r="5" fill="#fff" opacity=".55"/>
+  <rect x="64" y="101" width="672" height="294" rx="10" fill="#f8fafc"/>
+  <rect x="96" y="132" width="50" height="50" rx="12" fill="#123d72"/>
+  <path d="M107 154h28l-14-12-14 12Zm4 3v14h6v-10h8v10h6v-14" fill="#f6c453"/>
+  <text x="160" y="153" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#123d72">SMK MUHAMMADIYAH 1 SUKOHARJO</text>
+  <text x="160" y="175" font-family="Arial, sans-serif" font-size="12" fill="#64748b">Sistem Informasi Sekolah Terpadu</text>
+  <text x="96" y="239" font-family="Arial, sans-serif" font-size="33" font-weight="700" fill="#172b4d">Kenali SIMUSA</text>
+  <text x="96" y="267" font-family="Arial, sans-serif" font-size="15" fill="#52627a">Layanan digital sekolah dalam satu sistem.</text>
+  <rect x="96" y="291" width="145" height="38" rx="7" fill="#123d72"/>
+  <text x="119" y="315" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#fff">Jelajahi Layanan</text>
+  <rect x="530" y="137" width="170" height="210" rx="12" fill="#e8eff8"/>
+  <rect x="548" y="158" width="134" height="61" rx="8" fill="#fff"/>
+  <circle cx="570" cy="188" r="11" fill="#f6c453"/>
+  <rect x="590" y="179" width="72" height="7" rx="3.5" fill="#123d72"/>
+  <rect x="590" y="193" width="53" height="6" rx="3" fill="#a6b5c9"/>
+  <rect x="548" y="231" width="134" height="45" rx="8" fill="#fff"/>
+  <circle cx="570" cy="253" r="9" fill="#6ba6d9"/>
+  <rect x="590" y="246" width="72" height="6" rx="3" fill="#123d72"/>
+  <rect x="590" y="258" width="53" height="5" rx="2.5" fill="#a6b5c9"/>
+  <rect x="548" y="288" width="134" height="41" rx="8" fill="#fff"/>
+  <circle cx="570" cy="308" r="8" fill="#83b79b"/>
+  <rect x="590" y="302" width="72" height="6" rx="3" fill="#123d72"/>
+  <rect x="590" y="314" width="53" height="5" rx="2.5" fill="#a6b5c9"/>
+</svg>
